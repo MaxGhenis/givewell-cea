@@ -214,4 +214,6 @@ For donation decisions, use [GiveWell's published estimates](https://www.givewel
 **Source code**: [github.com/MaxGhenis/givewell-cea](https://github.com/MaxGhenis/givewell-cea)
 **Blog post**: [maxghenis.com/blog/givewell-cea](https://maxghenis.com/blog/givewell-cea/)
 
+Thanks to Brendan Phillips at GiveWell for feedback on an earlier version that helped me identify parameter mismatches and update to the November 2025 spreadsheets. This is not an official GiveWell product.
+
 Feedback welcome on accuracy, missing features, or observations from playing with the parameters.

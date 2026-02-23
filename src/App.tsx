@@ -486,6 +486,15 @@ function App() {
       "deworming": { type: "deworming", inputs: { ...DEFAULT_DW_INPUTS } },
     });
     setMoralWeights({ ...DEFAULT_MORAL_WEIGHTS });
+    setSelectedCountries({
+      amf: null,
+      "malaria-consortium": null,
+      "helen-keller": null,
+      "new-incentives": null,
+      givedirectly: null,
+      deworming: null,
+    });
+    setExpandedCharity(null);
   }, []);
 
   // Handle country change - updates inputs to country-specific values
